@@ -1,0 +1,9 @@
+# Versions used in the Kaggle run: torch 2.11, torchvision 0.26, timm 1.0.30, medmnist 3.0.2
+torch>=2.3
+torchvision>=0.18
+timm>=0.9
+medmnist>=3.0
+numpy
+pandas
+matplotlib
+scikit-learn
