@@ -2,3 +2,14 @@ Copyright (c) 2026 Tuna Parlak. All rights reserved.
 
 The source code is public for viewing only. You may not use, copy, modify
 or distribute it without written permission.
+
+---
+
+Third-party data
+
+This license covers only my own code and content. The BloodMNIST dataset
+(MedMNIST v2, based on Acevedo et al., 2020) is not included in this
+repository and is not covered by this license; it is licensed under
+CC BY 4.0 by its original authors. Blood cell images from the dataset that
+appear in the notebook outputs or in the figures (for example the Grad-CAM
+examples) remain under CC BY 4.0. See README.md for the full references.
