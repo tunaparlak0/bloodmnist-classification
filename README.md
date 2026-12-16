@@ -92,3 +92,7 @@ clinical use**. See Section 5 of the notebook for the full discussion of limitat
 5. R. R. Selvaraju et al., "Grad-CAM: Visual explanations from deep networks via gradient-based localization," *ICCV*, 2017.
 
 The BloodMNIST data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## License
+
+Copyright (c) 2026 Tuna Parlak. All rights reserved. The source code is public for viewing only and may not be used, copied, modified or distributed without written permission; see [LICENSE](LICENSE) for details.
